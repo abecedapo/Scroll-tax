@@ -1,7 +1,17 @@
 # Scroll Tax
 
-Updates for the Scroll Tax Android app. The app checks `latest/version.json` and installs newer versions by itself.
+An Android app that makes you learn a bit (Japanese or networking) before you can doomscroll Reels, Shorts and TikTok.
 
-Current version: **2.5**: Hearts are shared now: 3 in total, +1 every 90 min. Out of hearts? A heart lesson refills them instead of earning scroll time.
+Current version: **2.5.1**. Fixes "App not installed" on Xiaomi phones with the normal installer.
 
-First install: download [latest/ScrollTax-2.5.apk](latest/ScrollTax-2.5.apk) on your phone and open it.
+## Install
+
+1. On your Android phone, open this link in **Chrome**: **[Download Scroll Tax 2.5.1](https://raw.githubusercontent.com/abecedapo/Scroll-tax/main/latest/ScrollTax-2.5.1.apk)**
+   If Chrome says the file might be harmful, tap **Download anyway**.
+2. Tap the download to open it. If asked, allow Chrome to **install unknown apps**, go back, and tap **Install**.
+3. If Play Protect warns about an unknown app, tap **More details → Install anyway**.
+4. Open Scroll Tax and follow the intro. To turn on the blocker: **Settings → Accessibility → Scroll Tax**.
+   If it says **Restricted setting**: App info → **⋮** (top right) → **Allow restricted settings**, then try again.
+5. When the app asks about automatic updates, tap **Set up**. After that it updates itself.
+
+Still getting "App not installed"? Send a screenshot to whoever shared this link with you.
