@@ -4,11 +4,11 @@
 
 An Android app that makes you learn a bit (Japanese or networking) before you can doomscroll Reels, Shorts and TikTok.
 
-Current version: **2.7**. Scroll Tax is now Sekisho. No kanji, no reels.
+Current version: **2.8**. CCNA 1–3: 786 cards in 41 units, endless subnetting and binary drills, Cisco command typing and scenario questions.
 
 ## Install
 
-1. On your Android phone, open this link in **Chrome**: **[Download Sekisho 2.7](https://raw.githubusercontent.com/abecedapo/Scroll-tax/main/latest/ScrollTax-2.7.apk)**
+1. On your Android phone, open this link in **Chrome**: **[Download Sekisho 2.8](https://raw.githubusercontent.com/abecedapo/Scroll-tax/main/latest/ScrollTax-2.8.apk)**
    If Chrome says the file might be harmful, tap **Download anyway**.
 2. Tap the download to open it. If asked, allow Chrome to **install unknown apps**, go back, and tap **Install**.
 3. If Play Protect warns about an unknown app, tap **More details → Install anyway**.
