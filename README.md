@@ -2,11 +2,11 @@
 
 An Android app that makes you learn a bit (Japanese or networking) before you can doomscroll Reels, Shorts and TikTok.
 
-Current version: **2.5.1**. Fixes "App not installed" on Xiaomi phones with the normal installer.
+Current version: **2.6**. New Home / Settings / Help tabs with foldable sections. Pick how much time a lesson gives and how much you can bank (Settings → Lessons).
 
 ## Install
 
-1. On your Android phone, open this link in **Chrome**: **[Download Scroll Tax 2.5.1](https://raw.githubusercontent.com/abecedapo/Scroll-tax/main/latest/ScrollTax-2.5.1.apk)**
+1. On your Android phone, open this link in **Chrome**: **[Download Scroll Tax 2.6](https://raw.githubusercontent.com/abecedapo/Scroll-tax/main/latest/ScrollTax-2.6.apk)**
    If Chrome says the file might be harmful, tap **Download anyway**.
 2. Tap the download to open it. If asked, allow Chrome to **install unknown apps**, go back, and tap **Install**.
 3. If Play Protect warns about an unknown app, tap **More details → Install anyway**.
