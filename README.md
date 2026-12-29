@@ -4,11 +4,11 @@
 
 An Android app that makes you learn a bit (Japanese or networking) before you can doomscroll Reels, Shorts and TikTok.
 
-Current version: **3.0.1**. Polish: Progress shows one subject at a time, decks grouped by subject in Settings, Japanese-only bits hidden when you don't learn Japanese, new 'What you can learn' in Help.
+Current version: **3.0.2**. Cleaner look: far fewer emojis. Text-only tabs and section headers; emojis kept only where they mean something (hearts, streak, coins, speaker, path).
 
 ## Install
 
-1. On your Android phone, open this link in **Chrome**: **[Download Sekisho 3.0.1](https://raw.githubusercontent.com/abecedapo/Scroll-tax/main/latest/ScrollTax-3.0.1.apk)**
+1. On your Android phone, open this link in **Chrome**: **[Download Sekisho 3.0.2](https://raw.githubusercontent.com/abecedapo/Scroll-tax/main/latest/ScrollTax-3.0.2.apk)**
    If Chrome says the file might be harmful, tap **Download anyway**.
 2. Tap the download to open it. If asked, allow Chrome to **install unknown apps**, go back, and tap **Install**.
 3. If Play Protect warns about an unknown app, tap **More details → Install anyway**.
