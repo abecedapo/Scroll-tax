@@ -4,11 +4,11 @@
 
 An Android app that makes you learn a bit (Japanese or networking) before you can doomscroll Reels, Shorts and TikTok.
 
-Current version: **2.9**. Nov predmet: C# (PRO1) — celotna snov Programiranja 1 na nivoju izpita: tipkanje kode, vaje 'kaj izpiše', 'najdi napako' in test nivoja.
+Current version: **3.0**. Symbol bar for typing code and Cisco commands. Pick any mix of Japanese, CCNA and C# in the intro. Long code questions scroll on small screens. All text in English.
 
 ## Install
 
-1. On your Android phone, open this link in **Chrome**: **[Download Sekisho 2.9](https://raw.githubusercontent.com/abecedapo/Scroll-tax/main/latest/ScrollTax-2.9.apk)**
+1. On your Android phone, open this link in **Chrome**: **[Download Sekisho 3.0](https://raw.githubusercontent.com/abecedapo/Scroll-tax/main/latest/ScrollTax-3.0.apk)**
    If Chrome says the file might be harmful, tap **Download anyway**.
 2. Tap the download to open it. If asked, allow Chrome to **install unknown apps**, go back, and tap **Install**.
 3. If Play Protect warns about an unknown app, tap **More details → Install anyway**.
