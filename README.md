@@ -4,11 +4,11 @@
 
 An Android app that makes you learn a bit (Japanese or networking) before you can doomscroll Reels, Shorts and TikTok.
 
-Current version: **3.0.3**. Heart lessons are harder: 12 right to refill (was 5), each mistake takes one back, typos don't count, and a counter shows how far you are.
+Current version: **3.1**. New subject: Mandarin Chinese (HSK 1–2). Tone drills, pinyin typing (ni3 hao3), listening, 100 characters to draw in stroke order, and sentence building.
 
 ## Install
 
-1. On your Android phone, open this link in **Chrome**: **[Download Sekisho 3.0.3](https://raw.githubusercontent.com/abecedapo/Scroll-tax/main/latest/ScrollTax-3.0.3.apk)**
+1. On your Android phone, open this link in **Chrome**: **[Download Sekisho 3.1](https://raw.githubusercontent.com/abecedapo/Scroll-tax/main/latest/ScrollTax-3.1.apk)**
    If Chrome says the file might be harmful, tap **Download anyway**.
 2. Tap the download to open it. If asked, allow Chrome to **install unknown apps**, go back, and tap **Install**.
 3. If Play Protect warns about an unknown app, tap **More details → Install anyway**.
